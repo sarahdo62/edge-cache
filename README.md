@@ -1,0 +1,2 @@
+# edge-cache
+edge scratchpad
